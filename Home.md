@@ -152,5 +152,19 @@ Juno
     "userid":26
     }
 
+# Deployment
+
+    cd juno
+    git pull origin development
+    docker ps
+    docker rm -f a1a8f115e09c
+    docker images
+    docker rmi -f 194e14396ccc
+    git status
+    git branch
+    docker build -t juno -f Dockrfile .
+    docker images
+    docker run --name juno -d -p 8080:5000 juno
+
 
 
