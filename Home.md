@@ -145,12 +145,47 @@ Juno
 
 ### Postman testing URL
     Post
-    http://127.0.0.1:5000/api/awsaccount/getawsbuckets
+    api/awsaccount/getawsbuckets
 ### Input json
 
     {
     "userid":26
     }
+
+## Onboard GCP account
+
+### Postman testing URL
+    Post
+    api/gcpaccount/loadgcpaccounts
+### Input json
+
+    {
+    "accountname":"testact",
+    "userid":28,
+    "type": "service_account",
+    "project_id": "junotest-277105",
+    "private_key_id": "ed9b5401eda435610bc6b188ac32f1f746909ca3",
+    "private_key": “xxx",
+    "client_email": "juno-stack-serv-oyrfi@junotest-277105.iam.gserviceaccount.com",
+    "client_id": "103691775879719687388",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/juno-stack-serv-oyrfi%40junotest- 
+    277105.iam.gserviceaccount.com"
+    }
+
+## To get GCP buckets
+
+### Postman testing URL
+    Post
+    api/gcpaccount/getgcpbuckets
+### Input json
+
+    {
+    "userid":28
+    }
+
 
 # Deployment
 
